@@ -255,7 +255,7 @@ struct App {
 impl App {
     fn new() -> Self {
         let exe_dir = std::env::current_exe().ok().and_then(|p| p.parent().map(Path::to_path_buf));
-        let key_path = [exe_dir.map(|d| d.join(KEY_FILE)), Some(PathBuf::from(KEY_FILE)), Some(Path::new(env!("CARGO_MANIFEST_DIR")).join(KEY_FILE))]
+        let key_path = [exe_dir.map(|d| d.join(KEY_FILE)), Some(PathBuf::from(KEY_FILE))]
             .into_iter()
             .flatten()
             .find(|p| p.is_file())
