@@ -1,0 +1,4 @@
+target/
+backups/
+gta6_save_tool.py.txt
+*.jsav

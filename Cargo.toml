@@ -1,0 +1,14 @@
+[package]
+name = "gta6-save-editor"
+version = "0.1.0"
+edition = "2021"
+description = "Simple GUI editor for GTA VI Xbox story saves run through LARP / VIctory"
+license = "GPL-3.0-or-later"
+
+[dependencies]
+eframe = "0.33"
+serde_json = { version = "1", features = ["preserve_order", "arbitrary_precision"] }
+aes = "0.8"
+ctr = "0.9"
+sha2 = { version = "0.10", features = ["compress"] }
+lz4_flex = "0.11"
